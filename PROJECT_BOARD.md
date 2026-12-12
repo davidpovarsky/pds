@@ -22,6 +22,9 @@ Things worth testing or researching before deciding whether to implement them.
 
 ## Open Questions
 
+- [ ] Before deploying the 2026-12-12 upstream source candidate, validate the PDS 0.5.27 to 0.6.0 upgrade with the independent Torah AppView, isolated data, and backup/restore evidence. The source merge changes no live image, database, account policy, or service.
+- [ ] Review the existing Torah signup-policy difference during integrated acceptance: `torah-social/install.sh` still writes the legacy `PDS_INVITE_REQUIRED=false` setting. Upstream now honors that setting with a deprecation warning and defaults ordinary PDS installs to required invites. The source sync preserves the existing Torah behavior and all upstream warnings; registration acceptance and abuse controls remain a product gate.
+
 Important unresolved questions or uncertainties.
 
 ## Planned / Todo
@@ -35,6 +38,8 @@ Use Markdown checkboxes where useful:
 - [ ] Example item
 
 ## Done
+
+- [x] Prepare a history-preserving upstream synchronization candidate on `recovery/torah-pds-sync-20261212-4e3ffb32` (2026-12-12): merge official `bluesky-social/pds` main `bd7e82a70ec9042a962256d83493fd294fc76726` into maintained Torah source `02429f4f0f0f953f6d0ecf9844cba6d8431a748d`, retaining both lineages. The only conflict was independently added `AGENTS.md`; both complete guidance sections are retained. Custom Torah installer, isolation, DID routing, Caddy preservation helper, and test files remain byte-identical. The accepted [post-merge Caddy CI](https://github.com/davidpovarsky/pds/actions/runs/44978199790) is reusable for unchanged behavior; it is not a PDS 0.6.0 runtime or deployment result. Reconciliation with the fork default branch and production acceptance remain open.
 
 Completed items that are still useful to retain because they document an important decision, discovery, or implementation.
 
