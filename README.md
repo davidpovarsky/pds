@@ -22,11 +22,12 @@ Head over to the [ATProto Touchers Discord](https://discord.atprotocol.dev/) to 
     - [Open your cloud firewall for HTTP and HTTPS](#open-your-cloud-firewall-for-http-and-https)
     - [Configure DNS for your domain](#configure-dns-for-your-domain)
     - [Check that DNS is working as expected](#check-that-dns-is-working-as-expected)
-    - [Installing on Ubuntu 20.04/22.04/24.04 and Debian 11/12/13](#installing-on-ubuntu-200422042404-and-debian-111213)
+    - [Installing on Ubuntu 22.04/24.04/26.04 and Debian 11/12/13](#installing-on-ubuntu-220424042604-and-debian-111213)
     - [Verifying that your PDS is online and accessible](#verifying-that-your-pds-is-online-and-accessible)
     - [goat CLI](#goat-cli)
     - [Creating an account](#creating-an-account)
     - [Creating an account using an invite code](#creating-an-account-using-an-invite-code)
+    - [Why invite codes are required](#why-invite-codes-are-required)
     - [Using the Bluesky app with your PDS](#using-the-bluesky-app-with-your-pds)
     - [Setting up SMTP](#setting-up-smtp)
       - [Common SMTP issues](#common-smtp-issues)
@@ -141,7 +142,7 @@ Examples to check (record type `A`):
 
 These should all return your server's public IP.
 
-### Installing on Ubuntu 20.04/22.04/24.04 and Debian 11/12/13
+### Installing on Ubuntu 22.04/24.04/26.04 and Debian 11/12/13
 
 Note that this script assumes a relatively "fresh" VPS that is not also concurrently hosting a web server or anything else on port 80/443. If you intend to run a PDS alongside an existing webserver on the same VPS, you will not want to use this install script.
 
@@ -249,6 +250,18 @@ docker exec pds goat pds admin --admin-password PDS_ADMIN_PASSWORD create-invite
 ```
 
 When creating an account using the app, enter this invite code.
+
+### Why invite codes are required
+
+A PDS that does not require invite codes will create an account for anyone who calls `com.atproto.server.createAccount`. Spammers look for these servers and use scripts to register large numbers of accounts on them. This harms the network, and it harms you: Relays notice hosts whose account counts grow abnormally fast, and may throttle or block them.
+
+To let people sign up for your PDS, keep invite codes required and issue them from your own signup flow. For example, a small web app that you run can:
+
+1. Intermediate signups using methods like email confirmation, a CAPTCHA, a waitlist, a payment, or manual approval.
+2. Call `com.atproto.server.createInviteCode` on your PDS from your server, with `useCount` set to `1`. Keep `PDS_ADMIN_PASSWORD` on the server and never send it to the browser.
+3. Use the code to call `com.atproto.server.createAccount`.
+
+This keeps you in control of who can create accounts on your PDS and how fast.
 
 ### Using the Bluesky app with your PDS
 
@@ -363,7 +376,6 @@ sudo pdsadmin update
 | `PDS_EMAIL_FROM_ADDRESS`                    | None                               |
 | `PDS_CONTACT_EMAIL_ADDRESS`                 | None                               |
 | `PDS_RATE_LIMITS_ENABLED`                   | `true`                             |
-| `PDS_INVITE_REQUIRED`                       | `true`                             |
 
 ### Customizing the appearance
 
