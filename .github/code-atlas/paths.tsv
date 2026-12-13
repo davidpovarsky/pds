@@ -1,0 +1,37 @@
+path	category	comparison	object	mode	bytes
+.github/dependabot.yml	בנייה וכלים	זהה למקור	a7c29f8d7cb356960cedbbde9d9beb5b947ce580	100644	1058
+.github/workflows/build-and-push-ghcr.yaml	בנייה וכלים	נתיב משותף שהשתנה	db4a97ca686ccf5cff490f7618fddf6487bb9aa2	100644	3420
+.github/workflows/live-activity-bridge.yml	בנייה וכלים	ללא התאמה במקור	4b49d78bd70b630a4736367dd2489e3d741b9121	100644	1262
+.gitignore	אחר	זהה למקור	38657bed1f7ae0c83d0858a262d3ba2a0258dd4e	100644	28
+ACCOUNT_MIGRATION.md	תיעוד וראיות	זהה למקור	dc75b15f88c681449d33327de67a3d9e4694b07e	100644	10961
+AGENTS.md	תיעוד וראיות	נתיב משותף שהשתנה	5bd7037949596a7714fcd332ef40015aa8e6a16f	100644	1368
+Dockerfile	אחר	נתיב משותף שהשתנה	f7c7d60272d0b363c392441966020a0631c32c49	100644	1418
+LICENSE-APACHE.txt	אחר	זהה למקור	d645695673349e3947e8e5ae42332d0ac3164cd7	100644	11358
+LICENSE-MIT.txt	אחר	זהה למקור	9cf106272ac3b56b0c4c80218e8fc10a664ca5f4	100644	1036
+LICENSE.txt	אחר	זהה למקור	a96dd61e293e9363366cb93925fc3b4610d43ada	100644	522
+PROJECT_BOARD.md	תיעוד וראיות	ללא התאמה במקור	720b9a33fd3eb2ee8ccf466e98ef8ce4af8f9e08	100644	1330
+PUBLISH.md	תיעוד וראיות	זהה למקור	b813d2f861dced8dfa4cd32cc6454042e17382d7	100644	2054
+README.md	תיעוד וראיות	נתיב משותף שהשתנה	23241bd852dc95cfa496e4c4ed99ea67d4ff9b0b	100644	22405
+assets/account-migration.png	משאבים ותרגום	זהה למקור	be80040195ff0f733b442fe394905565f55ff27e	100644	207899
+assets/pds-dashboard.png	משאבים ותרגום	זהה למקור	82751753535317c7da51197bbe0aa266fd87eb43	100644	448619
+compose.yaml	בנייה וכלים	נתיב משותף שהשתנה	75cf1d9b9daf0869fb38f8aa9a08d9a6c6e8a1db	100644	901
+installer.sh	בנייה וכלים	נתיב משותף שהשתנה	ef067606c290db6e0ee101303b6fc5a4e31502e0	100644	13334
+monitoring/README.md	תיעוד וראיות	זהה למקור	7c0b4231b971db22a27a2d66f86bca6f1071ca2e	100644	9517
+monitoring/compose.yaml	בנייה וכלים	זהה למקור	9bc35284000081fb9b2a569f763a1c1a3cc50537	100644	2365
+monitoring/dashboards/pds-overview.json	אחר	זהה למקור	4e9015de74ff21ec9b4fe973bb37dff78ab309b3	100644	23804
+monitoring/grafana/provisioning/alerting/.gitkeep	אחר	זהה למקור	2932741579499b451c0e0fbb75b7a5770a14c906	100644	65
+monitoring/grafana/provisioning/dashboards/pds.yml	בנייה וכלים	זהה למקור	55059bda100d4bf1ff213720a468b3e343d1c439	100644	219
+monitoring/grafana/provisioning/datasources/prometheus.yml	בנייה וכלים	זהה למקור	82e8b820bea311ba31cef78ba46c558fcfe6d987	100644	221
+monitoring/grafana/provisioning/plugins/.gitkeep	אחר	זהה למקור	2932741579499b451c0e0fbb75b7a5770a14c906	100644	65
+monitoring/prometheus.yml	בנייה וכלים	זהה למקור	1087300ac2107a95e3daa423b4f5bfed03551df0	100644	758
+pdsadmin.sh	בנייה וכלים	זהה למקור	505ada38e2bdd13dc584a10c1a64caff6ea3677d	100644	742
+pdsadmin/account.sh	בנייה וכלים	זהה למקור	d87c4a6d995f500ec436d98d46a68c9bfa669c18	100644	6190
+pdsadmin/create-invite-code.sh	בנייה וכלים	זהה למקור	2e3d1c8305da6db0e4700d90e845df0a34a902ad	100644	416
+pdsadmin/help.sh	בנייה וכלים	זהה למקור	9993523484f6f75e16daf415aca5ebb9285e88e5	100644	1166
+pdsadmin/request-crawl.sh	בנייה וכלים	זהה למקור	fe83d2b1c7c513723b040e1267c9e93ea8170173	100644	821
+pdsadmin/update.sh	בנייה וכלים	נתיב משותף שהשתנה	b6f0ed6e4bc38d096306b1f2cceb0243571e843d	100644	1023
+sample.env	אחר	נתיב משותף שהשתנה	9e83d3fc6b0cdf556833c40342649b0cabc25009	100644	562
+scripts/validate-project-board.sh	בנייה וכלים	ללא התאמה במקור	830231a8479d23b1b6cc86c17317d73b11289f81	100755	500
+service/index.ts	שירותים וגישור	נתיב משותף שהשתנה	c9b1db64f2cae35674b5f6fe71e105550d339999	100644	2827
+service/package.json	בנייה וכלים	נתיב משותף שהשתנה	6596f26064fe6416d81ab77551723028bb08f756	100644	453
+service/pnpm-lock.yaml	בנייה וכלים	נתיב משותף שהשתנה	986a3b3ef8214304db6f2a934834dbb73d099c6e	100644	175757

@@ -1,0 +1,51 @@
+pds @ 873ed43765a993558078b260dc3cd1df4ecd329b
+.github/
+  workflows/
+    build-and-push-ghcr.yaml
+    live-activity-bridge.yml
+  dependabot.yml
+assets/
+  account-migration.png
+  pds-dashboard.png
+monitoring/
+  dashboards/
+    pds-overview.json
+  grafana/
+    provisioning/
+      alerting/
+        .gitkeep
+      dashboards/
+        pds.yml
+      datasources/
+        prometheus.yml
+      plugins/
+        .gitkeep
+  compose.yaml
+  prometheus.yml
+  README.md
+pdsadmin/
+  account.sh
+  create-invite-code.sh
+  help.sh
+  request-crawl.sh
+  update.sh
+scripts/
+  validate-project-board.sh
+service/
+  index.ts
+  package.json
+  pnpm-lock.yaml
+.gitignore
+ACCOUNT_MIGRATION.md
+AGENTS.md
+compose.yaml
+Dockerfile
+installer.sh
+LICENSE-APACHE.txt
+LICENSE-MIT.txt
+LICENSE.txt
+pdsadmin.sh
+PROJECT_BOARD.md
+PUBLISH.md
+README.md
+sample.env
