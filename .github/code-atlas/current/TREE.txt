@@ -1,0 +1,30 @@
+# pds · recovery/torah-pds-sync-20261212-4e3ffb32 · 876338e3dd · 55 tracked paths (synced 2026-12-21)
+
+.dockerignore
+.github/  (5)
+  .github/workflows/  (4)
+.gitignore
+ACCOUNT_MIGRATION.md
+AGENTS.md
+CLAUDE.md
+Dockerfile
+EVIDENCE_ARCHIVE.md
+LICENSE-APACHE.txt
+LICENSE-MIT.txt
+LICENSE.txt
+PROJECT_BOARD.md
+PUBLISH.md
+README.md
+assets/  (2)
+compose.yaml
+installer.sh
+monitoring/  (8)
+  monitoring/dashboards/  (1)
+  monitoring/grafana/  (4)
+    monitoring/grafana/provisioning/  (4)
+pdsadmin.sh
+pdsadmin/  (5)
+sample.env
+scripts/  (1)
+service/  (4)
+torah-social/  (13)
