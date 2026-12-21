@@ -1,0 +1,15 @@
+path	line	symbol
+service/index.ts	66	getEnv
+service/index.ts	73	ver
+torah-social/configure-caddy.py	26	run
+torah-social/configure-caddy.py	33	tokens
+torah-social/configure-caddy.py	37	global_block
+torah-social/configure-caddy.py	58	configured_binding
+torah-social/configure-caddy.py	71	valid_address
+torah-social/configure-caddy.py	83	select_address
+torah-social/test_caddy_config.py	45	CaddyPreservationTests
+torah-social/test_caddy_config.py	46	test_bind_change_preserves_every_existing_route_byte
+torah-social/test_caddy_config.py	51	test_recovered_config_is_idempotent
+torah-social/test_caddy_config.py	58	test_explicit_new_interface_replaces_only_binding
+torah-social/test_caddy_config.py	63	test_missing_global_block_keeps_existing_site
+torah-social/test_caddy_config.py	69	test_fresh_site_template_uses_the_selected_interface

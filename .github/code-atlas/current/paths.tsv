@@ -1,0 +1,54 @@
+path	size	category
+.github/dependabot.yml	1058	בנייה וכלים
+.github/workflows/build-and-push-ghcr.yaml	3420	בנייה וכלים
+.github/workflows/evidence-hygiene-guard.yml	3799	בנייה וכלים
+.github/workflows/torah-social-caddy-repair.yml	2493	בנייה וכלים
+.github/workflows/torah-social-deploy-check.yml	2037	בנייה וכלים
+.gitignore	547	משאבים ונכסים
+ACCOUNT_MIGRATION.md	10961	תיעוד
+AGENTS.md	3556	תיעוד
+CLAUDE.md	2229	תיעוד
+Dockerfile	1418	משאבים ונכסים
+EVIDENCE_ARCHIVE.md	1255	תיעוד
+LICENSE-APACHE.txt	11358	תיעוד
+LICENSE-MIT.txt	1036	תיעוד
+LICENSE.txt	522	תיעוד
+PROJECT_BOARD.md	2208	תיעוד
+PUBLISH.md	2054	תיעוד
+README.md	22405	תיעוד
+assets/account-migration.png	207899	משאבים ונכסים
+assets/pds-dashboard.png	448619	משאבים ונכסים
+compose.yaml	901	בנייה וכלים
+installer.sh	13334	מימוש
+monitoring/README.md	9517	תיעוד
+monitoring/compose.yaml	2365	בנייה וכלים
+monitoring/dashboards/pds-overview.json	23804	מסכים וממשק
+monitoring/grafana/provisioning/alerting/.gitkeep	65	משאבים ונכסים
+monitoring/grafana/provisioning/dashboards/pds.yml	219	בנייה וכלים
+monitoring/grafana/provisioning/datasources/prometheus.yml	221	בנייה וכלים
+monitoring/grafana/provisioning/plugins/.gitkeep	65	משאבים ונכסים
+monitoring/prometheus.yml	758	בנייה וכלים
+pdsadmin.sh	742	מימוש
+pdsadmin/account.sh	6190	מימוש
+pdsadmin/create-invite-code.sh	416	מימוש
+pdsadmin/help.sh	1166	מימוש
+pdsadmin/request-crawl.sh	821	מימוש
+pdsadmin/update.sh	1023	מימוש
+sample.env	562	משאבים ונכסים
+scripts/validate-project-board.sh	500	מימוש
+service/index.ts	2827	שירותים וליבה
+service/package.json	453	בנייה וכלים
+service/pnpm-lock.yaml	175757	בנייה וכלים
+torah-social/README.md	4754	תיעוד
+torah-social/configure-caddy.py	11701	מימוש
+torah-social/deploy-web.sh	4736	מימוש
+torah-social/fix-firewall.sh	952	מימוש
+torah-social/install-appview.sh	12114	מסכים וממשק
+torah-social/install.sh	9817	מימוש
+torah-social/oci-bootstrap.sh	11511	מימוש
+torah-social/oci-deploy-web.sh	2009	מימוש
+torah-social/oci-fix-web-access.sh	5977	מימוש
+torah-social/oci-install-appview.sh	5030	מסכים וממשק
+torah-social/oci-resume.sh	4574	מימוש
+torah-social/smoke-test.sh	12491	מימוש
+torah-social/test_caddy_config.py	6938	מימוש
