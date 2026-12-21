@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # pds — Agent Instructions (CLAUDE.md)
 
 <!-- itorah-hygiene-and-catalog-policy-20261221 -->
