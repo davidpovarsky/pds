@@ -1,0 +1,41 @@
+path	size	category
+.github/dependabot.yml	1058	בנייה וכלים
+.github/workflows/build-and-push-ghcr.yaml	3420	בנייה וכלים
+.github/workflows/evidence-hygiene-guard.yml	3799	בנייה וכלים
+.github/workflows/live-activity-bridge.yml	1262	בנייה וכלים
+.gitignore	547	משאבים ונכסים
+ACCOUNT_MIGRATION.md	10961	תיעוד
+AGENTS.md	3556	תיעוד
+CLAUDE.md	2229	תיעוד
+CODE_ATLAS.md	5614	תיעוד
+Dockerfile	1418	משאבים ונכסים
+EVIDENCE_ARCHIVE.md	1226	תיעוד
+LICENSE-APACHE.txt	11358	תיעוד
+LICENSE-MIT.txt	1036	תיעוד
+LICENSE.txt	522	תיעוד
+PROJECT_BOARD.md	1330	תיעוד
+PUBLISH.md	2054	תיעוד
+README.md	22462	תיעוד
+assets/account-migration.png	207899	משאבים ונכסים
+assets/pds-dashboard.png	448619	משאבים ונכסים
+compose.yaml	901	בנייה וכלים
+installer.sh	13334	מימוש
+monitoring/README.md	9517	תיעוד
+monitoring/compose.yaml	2365	בנייה וכלים
+monitoring/dashboards/pds-overview.json	23804	מסכים וממשק
+monitoring/grafana/provisioning/alerting/.gitkeep	65	משאבים ונכסים
+monitoring/grafana/provisioning/dashboards/pds.yml	219	בנייה וכלים
+monitoring/grafana/provisioning/datasources/prometheus.yml	221	בנייה וכלים
+monitoring/grafana/provisioning/plugins/.gitkeep	65	משאבים ונכסים
+monitoring/prometheus.yml	758	בנייה וכלים
+pdsadmin.sh	742	מימוש
+pdsadmin/account.sh	6190	מימוש
+pdsadmin/create-invite-code.sh	416	מימוש
+pdsadmin/help.sh	1166	מימוש
+pdsadmin/request-crawl.sh	821	מימוש
+pdsadmin/update.sh	1023	מימוש
+sample.env	562	משאבים ונכסים
+scripts/validate-project-board.sh	500	מימוש
+service/index.ts	2827	שירותים וליבה
+service/package.json	453	בנייה וכלים
+service/pnpm-lock.yaml	175757	בנייה וכלים

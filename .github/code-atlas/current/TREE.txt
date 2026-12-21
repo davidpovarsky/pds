@@ -1,0 +1,29 @@
+# pds · main · 8056ef0a40 · 40 tracked paths (synced 2026-12-21)
+
+.github/  (4)
+  .github/workflows/  (3)
+.gitignore
+ACCOUNT_MIGRATION.md
+AGENTS.md
+CLAUDE.md
+CODE_ATLAS.md
+Dockerfile
+EVIDENCE_ARCHIVE.md
+LICENSE-APACHE.txt
+LICENSE-MIT.txt
+LICENSE.txt
+PROJECT_BOARD.md
+PUBLISH.md
+README.md
+assets/  (2)
+compose.yaml
+installer.sh
+monitoring/  (8)
+  monitoring/dashboards/  (1)
+  monitoring/grafana/  (4)
+    monitoring/grafana/provisioning/  (4)
+pdsadmin.sh
+pdsadmin/  (5)
+sample.env
+scripts/  (1)
+service/  (3)

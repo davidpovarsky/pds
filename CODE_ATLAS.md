@@ -1,5 +1,53 @@
 # PDS · אריזת שרת
 
+<!-- code-atlas-live-sync-20261221 -->
+## קטלוג חי לענף הנוכחי (`main`)
+
+- **מאגר:** `davidpovarsky/pds` · **ענף:** `main` · **בסיס מסונכרן:** `8056ef0a4091` · **תאריך סנכרון:** `2026-12-21`
+- **סה״כ נתיבים במעקב (אחרי ניקיון):** `40` · **תיקיות קוד:** `4`
+- **קבצי הקטלוג החי:** [תיקיות מימוש](.github/code-atlas/current/MODULES.md) · [עץ מלא](.github/code-atlas/current/TREE.txt) · [מפתח נתיבים](.github/code-atlas/current/paths.tsv) · [הצהרות קוד](.github/code-atlas/current/symbols.tsv)
+- **כללי נקיות וראיות:** [`EVIDENCE_ARCHIVE.md`](EVIDENCE_ARCHIVE.md) · [`.github/workflows/evidence-hygiene-guard.yml`](.github/workflows/evidence-hygiene-guard.yml)
+
+### עץ ברמה העליונה (main)
+
+```text
+  .github/  (4)
+  .gitignore
+  ACCOUNT_MIGRATION.md
+  AGENTS.md
+  CLAUDE.md
+  CODE_ATLAS.md
+  Dockerfile
+  EVIDENCE_ARCHIVE.md
+  LICENSE-APACHE.txt
+  LICENSE-MIT.txt
+  LICENSE.txt
+  PROJECT_BOARD.md
+  PUBLISH.md
+  README.md
+  assets/  (2)
+  compose.yaml
+  installer.sh
+  monitoring/  (8)
+  pdsadmin/  (5)
+  pdsadmin.sh
+  sample.env
+  scripts/  (1)
+  service/  (3)
+```
+
+### התפלגות נתיבים (main)
+
+| סוג משוער | כמות | דוגמאות |
+|---|---:|---|
+| תיעוד | 12 | `ACCOUNT_MIGRATION.md` · `AGENTS.md` |
+| בנייה וכלים | 11 | `.github/dependabot.yml` · `.github/workflows/build-and-push-ghcr.yaml` |
+| מימוש | 8 | `installer.sh` · `pdsadmin.sh` |
+| משאבים ונכסים | 7 | `.gitignore` · `Dockerfile` |
+| מסכים וממשק | 1 | `monitoring/dashboards/pds-overview.json` |
+| שירותים וליבה | 1 | `service/index.ts` |
+<!-- /code-atlas-live-sync-20261221 -->
+
 [תיקיות מימוש](.github/code-atlas/MODULES.md) · [עץ מלא](.github/code-atlas/TREE.txt) · [מפתח נתיבים](.github/code-atlas/paths.tsv) · [הצהרות נבחרות](.github/code-atlas/symbols.tsv)
 
 **בחירת גרסה** · המדריך להלן מתייחס לענף ברירת המחדל `main`. לפני עריכה השוו את ענף העבודה ואת מזהה הגרסה. המפה מתעדת את מבנה הפרויקט ואינה מעניקה הרשאות כתיבה.
